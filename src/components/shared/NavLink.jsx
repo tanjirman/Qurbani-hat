@@ -11,7 +11,7 @@ const NavLink = ({ href, children }) => {
   return (
     <Link
       href={href}
-      className={`${isActive && "border-b-3 py-2 border-green-800"} `}
+      className={`${isActive && "border-b-3 py-2 border-green-700"} `}
     >
       {children}
     </Link>
