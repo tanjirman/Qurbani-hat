@@ -1,9 +1,13 @@
 import Hero from "@/components/homePage/Hero";
-import Image from "next/image";
+
+import FeaturedAnimals from "@/components/homePage/FeatureAnimals";
 
 export default function Home() {
   return (
-    
+    <>
     <Hero/>
+
+   <FeaturedAnimals/>
+</>
   );
 }
