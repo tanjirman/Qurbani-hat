@@ -3,11 +3,10 @@ import animals from "../../../public/data/animal.json";
 import Image from "next/image";
 
 const FeaturedAnimals = () => {
-  // Requirement: Show exactly 4 featured items
   const featuredItems = animals.slice(0, 4);
 
   return (
-    <section className="py-20 bg-slate-50"> {/* Light slate background makes white cards pop */}
+    <section className="py-20 bg-slate-50"> 
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-extrabold text-slate-900 mb-4">
@@ -16,7 +15,7 @@ const FeaturedAnimals = () => {
           <div className="w-24 h-1 bg-green-600 mx-auto rounded-full"></div>
         </div>
 
-        {/* Changed grid-cols-2 to grid-cols-4 for a professional desktop row */}
+        
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {featuredItems.map((animal) => (
             <div
@@ -33,7 +32,7 @@ const FeaturedAnimals = () => {
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 {/* Subtle Gradient for premium feel */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                <div className="absolute inset-0 bg-linear-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                 
                 <span className="absolute top-4 right-4 bg-white/90 backdrop-blur-md text-green-800 text-xs font-bold px-3 py-1.5 rounded-full shadow-sm">
                   {animal.category}
