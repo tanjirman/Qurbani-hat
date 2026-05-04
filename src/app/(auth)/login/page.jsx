@@ -21,12 +21,11 @@ export default function LoginPage() {
   const handleLogin = (e) => {
     e.preventDefault();
 
-    // Simulated login logic for your project
-    // In a real app, you'd call your Firebase or API here
+    
     if (email && password.length >= 6) {
       const userData = {
         email,
-        name: email.split('@')[0], // Simple name extraction
+        name: email.split('@')[0], 
         role: 'student'
       };
 
@@ -38,7 +37,7 @@ export default function LoginPage() {
     }
   };
 
-  if (loading) return null; // Let the global loader handle this
+  if (loading) return null; 
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-slate-50 px-4">

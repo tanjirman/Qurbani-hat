@@ -37,7 +37,7 @@ export default function RootLayout({ children }) {
           
           {/* RootWrapper handles the Global Loading logic */}
           <RootWrapper>
-            <main className="flex-grow">
+            <main className="grow">
               {children}
             </main>
           </RootWrapper>

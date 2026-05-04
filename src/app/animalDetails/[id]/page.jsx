@@ -19,7 +19,7 @@ const AnimalDetailsPage = () => {
           
           {/* Visual Side */}
           <div className="lg:col-span-7">
-            <div className="relative h-[500px] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
+            <div className="relative h-125 w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
               <Image src={animal.image} alt={animal.name} fill className="object-cover" />
             </div>
           </div>
